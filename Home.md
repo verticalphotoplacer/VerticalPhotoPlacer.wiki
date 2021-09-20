@@ -5,20 +5,20 @@ The Vertical Photo Placer Plugin (VPP) is a free open source plugin for QGIS tha
 The objective of VPP is to provide a tool for quickly geo-referencing and visualization of vertical drone photos on map. Geo-reference is done by generating a world file for each photo according to ESRI specification, see https://en.wikipedia.org/wiki/World_file for detailed information.
 
 This plugin should be used in cases when quick information visualization is needed such as disaster response. If geo-referencing accuracy is important, more advanced tools should be considered.
-To be updated.
 
 ## Quick Start
+VPP has a simple user interface. 
 
 ## Improving visualization of vertical drone photos
-To be updated.
+
 
 ### Home point position
 
-To be updated.
 
 ### Adjacent photo matching
 To be updated.
 
 
 ### Simple correction
-To be updated.
+This feature tries to estimate photo's ground altitude from GPS altitude. The ground altitude is considered part of GPS altitude. The remaining part is terrain elevation. Therefore, to use Simple correction, a digital elevation data file (DEM) is required. DEM file could be SRTM or any applicable datasets. 
+Because Simple correction uses GPS altitude which may often be less stable than Barometer altitude, this feature should be used in case where the photos do not have Barometer altitude. 
