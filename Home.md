@@ -5,7 +5,11 @@ If you're planning to contribute to the docs - either by updating/editing the En
 **Table of content**
 <a name="table_of_content"/>
 
-* [Hackfesthfh](Hackfest)
+* [Quick start](quick_start)
+* [Improve visualization](improve_visualization)
+* [Home point position](home_point)
+* [Adjacent photo matching](adj_matching)
+* [Simple correction](simple)
 
 ## Current tasks
 <a name="current_tasks"/>
