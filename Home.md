@@ -7,7 +7,7 @@ If you're planning to contribute to the docs - either by updating/editing the En
 **Table of content**
 <a name="table_of_content"/>
 
-* [Quick start](quick_start)https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/wiki/_new
+* [Quick start](quick_start)
 * [Improve visualization](improve_visualization)
 
 ## Current tasks
