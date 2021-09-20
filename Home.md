@@ -5,7 +5,7 @@ If you're planning to contribute to the docs - either by updating/editing the En
 **Table of content**
 <a name="table_of_content"/>
 
-* [Hackfest](Hackfest)
+* [Hackfest](Hackfest1)
 
 ## Current tasks
 <a name="current_tasks"/>
