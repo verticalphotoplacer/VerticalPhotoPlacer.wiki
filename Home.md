@@ -5,13 +5,18 @@ The Vertical Photo Placer Plugin (VPP) is a free open source plugin for QGIS tha
 If you're planning to contribute to the docs - either by updating/editing the English version, or by translating the docs, please have a look at the [Documentation Guidelines](https://docs.qgis.org/3.16/en/docs/).
 
 ## Quick Start
+To be updated.
 
 ## Improving visualization of vertical drone photos
+To be updated.
 
 ### Home point position
 
-The Training Manual is currently being ported to QGIS 2.16 in the master branch of the QGIS-Documentation repository.
+To be updated.
 
 ### Adjacent photo matching
+To be updated.
+
 
 ### Simple correction
+To be updated.
