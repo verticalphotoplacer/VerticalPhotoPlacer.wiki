@@ -7,8 +7,8 @@ If you're planning to contribute to the docs - either by updating/editing the En
 **Table of content**
 <a name="table_of_content"/>
 
-* [Quick start](quick_start)
-* [Improve visualization](improve_visualization)
+* [Quick start](Quick Start)
+* [Improve visualization](Improving visualization of vertical drone photos)
 
 ## Current tasks
 <a name="current_tasks"/>
