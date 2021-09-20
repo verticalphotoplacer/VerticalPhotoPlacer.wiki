@@ -4,7 +4,7 @@ The Vertical Photo Placer Plugin (VPP) is a free open source plugin for QGIS tha
 
 The objective of VPP is to provide a tool for quickly geo-referencing and visualization of vertical drone photos on map. Geo-reference is done by generating a world file for each photo according to ESRI specification, see https://en.wikipedia.org/wiki/World_file for detailed information.
 
-This plugin should be used in cases when quick information visualization is needed such as disaster response. If geo-referencing accuracy is important, more advanced tools should be considered.## Quick Start
+This plugin should be used in cases when quick information visualization is needed such as disaster response. If geo-referencing accuracy is important, more advanced tools should be considered.
 To be updated.
 
 ## Quick Start
