@@ -1,6 +1,6 @@
-Welcome to the QGIS-Documentation wiki!
+Welcome to the Vertical Photo Placer wiki!
 
-If you're planning to contribute to the docs - either by updating/editing the English version, or by translating the docs, please have a look at the [Documentation Guidelines](http://docs.qgis.org/2.14/en/docs/documentation_guidelines/).
+If you're planning to contribute to the docs - either by updating/editing the English version, or by translating the docs, please have a look at the [Documentation Guidelines](https://docs.qgis.org/3.16/en/docs/).
 
 **Table of content**
 <a name="table_of_content"/>
