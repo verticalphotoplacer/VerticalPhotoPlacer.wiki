@@ -8,10 +8,10 @@ If you're planning to contribute to the docs - either by updating/editing the En
 
 # Improving visualization of vertical drone photos
 
-1. Home point position
+- Home point position
 
 The Training Manual is currently being ported to QGIS 2.16 in the master branch of the QGIS-Documentation repository.
 
-2 Adjacent photo matching
+- Adjacent photo matching
 
-3. Simple correction
+- Simple correction
