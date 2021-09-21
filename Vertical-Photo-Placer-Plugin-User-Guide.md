@@ -1,4 +1,4 @@
-Welcome to the Vertical Photo Placer wiki!
+Welcome to the Vertical Photo Placer Plugin wiki!
 
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/icon/app_smaller.png?raw=true) The Vertical Photo Placer Plugin (VPP) is a free open source plugin for QGIS that performs quick placement of vertical drone photos on map.
 
