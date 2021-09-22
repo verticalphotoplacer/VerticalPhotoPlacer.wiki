@@ -19,8 +19,12 @@ The default VPP user interface requires only one input to work, which is fullpat
 
 ### Home point position
 ![HomepointUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/HomepointUI.PNG?raw=true)
+|:--:| 
+| *Guide to Home point correction* |
 
 ![Homepoint_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/homepoint_principle.png?raw=true)
+|:--:| 
+| *Background of estimation of photo's ground altitude from home point's terrain altitude* |
 
 ### Adjacent photo matching
 To be updated.
@@ -32,12 +36,16 @@ To be updated.
 
 
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/adj_principle.png?raw=true)
+|:--:| 
+| *Background of estimation of photo's ground altitude by matching two adjacent photos* |
 
 ### Simple correction
 
 ![SimpleUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/SimpleUI.PNG?raw=true)
 
 ![SimpleCorr_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/simplecorr_principle.png?raw=true)
+|:--:| 
+| *Background of estimation of photo's ground altitude by terrain substraction* |
 
 This feature tries to estimate photo's ground altitude from GPS altitude. The ground altitude is considered part of GPS altitude. The remaining part is terrain elevation. Therefore, to use Simple correction, a digital elevation data file (DEM) is required. DEM file could be SRTM or any applicable datasets. 
 
