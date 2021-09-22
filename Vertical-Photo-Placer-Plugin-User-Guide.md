@@ -8,6 +8,7 @@ This plugin should be used in cases when quick information visualization is need
 
 ## Quick Start
 VPP has a simple user interface. 
+
 ![DefaultUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/DefaultUI.PNG?raw=true)
 
 ## Improving visualization of vertical drone photos
