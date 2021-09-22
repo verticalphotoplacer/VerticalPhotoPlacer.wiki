@@ -12,10 +12,7 @@ The default VPP user interface requires only one input to work, which is fullpat
 |![DefaultUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/DefaultUI.PNG?raw=true#center)|
 |:--:| 
 | *Guide to Quick view* |
-`img[src*='#center'] { `
-    `display: block;`
-    `margin: auto;`
-`}`
+
 
 ## Improving visualization of vertical drone photos
 
