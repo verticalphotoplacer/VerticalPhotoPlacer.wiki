@@ -24,7 +24,9 @@ To be updated.
 
 ![Adj_UI_after](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_after.PNG?raw=true)
 
+
 ![Adj_UI_before](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_before.PNG?raw=true)
+
 
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/adj_principle.png?raw=true)
 
