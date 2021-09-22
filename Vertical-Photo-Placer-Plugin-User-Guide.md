@@ -8,18 +8,29 @@ This plugin should be used in cases when quick information visualization is need
 
 ## Quick Start
 VPP has a simple user interface. 
+![DefaultUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/DefaultUI.PNG?raw=true)
 
 ## Improving visualization of vertical drone photos
 
 
 ### Home point position
+![HomepointUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/HomepointUI.PNG?raw=true)
+
 ![Homepoint_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/homepoint_principle.png?raw=true)
 
 ### Adjacent photo matching
 To be updated.
+
+![Adj_UI_after](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_after.PNG?raw=true)
+
+![Adj_UI_before](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_before.PNG?raw=true)
+
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/adj_principle.png?raw=true)
 
 ### Simple correction
+
+![SimpleUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/SimpleUI.PNG?raw=true)
+
 ![SimpleCorr_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/simplecorr_principle.png?raw=true)
 
 This feature tries to estimate photo's ground altitude from GPS altitude. The ground altitude is considered part of GPS altitude. The remaining part is terrain elevation. Therefore, to use Simple correction, a digital elevation data file (DEM) is required. DEM file could be SRTM or any applicable datasets. 
