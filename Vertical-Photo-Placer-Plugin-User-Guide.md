@@ -30,10 +30,12 @@ The default VPP user interface requires only one input to work, which is fullpat
 To be updated.
 
 ![Adj_UI_after](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_after.PNG?raw=true)
-
+|:--:| 
+| *Guide to Adjacent photos matching (after sliding)* |
 
 ![Adj_UI_before](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_before.PNG?raw=true)
-
+|:--:| 
+| *Guide to Adjacent photos matching (before sliding)* |
 
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/adj_principle.png?raw=true)
 |:--:| 
@@ -42,6 +44,8 @@ To be updated.
 ### Simple correction
 
 ![SimpleUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/SimpleUI.PNG?raw=true)
+|:--:| 
+| *Guide to Simple correction* |
 
 ![SimpleCorr_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/simplecorr_principle.png?raw=true)
 |:--:| 
