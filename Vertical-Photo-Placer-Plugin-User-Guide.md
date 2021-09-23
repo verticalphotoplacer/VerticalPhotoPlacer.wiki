@@ -11,7 +11,7 @@ The default VPP user interface requires only one input to work, which is fullpat
 
 |![DefaultUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/DefaultUI.PNG?raw=true#center)|
 |:--:| 
-| *Guide to Quick view* |
+| *Figure 1. Guide to Quick view* |
 
 
 ## Improving visualization of vertical drone photos
@@ -20,36 +20,36 @@ The default VPP user interface requires only one input to work, which is fullpat
 ### Home point position
 ![HomepointUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/HomepointUI.PNG?raw=true)
 |:--:| 
-| *Guide to Home point correction* |
+| *Figure 2. Guide to Home point correction* |
 
 ![Homepoint_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/homepoint_principle.png?raw=true)
 |:--:| 
-| *Background of estimation of photo's ground altitude from home point's terrain altitude* |
+| *Figure 3. Background of estimation of photo's ground altitude from home point's terrain altitude* |
 
 ### Adjacent photo matching
 To be updated.
 
 ![Adj_UI_after](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_after.PNG?raw=true)
 |:--:| 
-| *Guide to Adjacent photos matching (after sliding)* |
+| *Figure 4. Guide to Adjacent photos matching (after sliding)* |
 
 ![Adj_UI_before](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/Adj_UI_before.PNG?raw=true)
 |:--:| 
-| *Guide to Adjacent photos matching (before sliding)* |
+| *Figure 5. Guide to Adjacent photos matching (before sliding)* |
 
 ![ADJ_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/adj_principle.png?raw=true)
 |:--:| 
-| *Background of estimation of photo's ground altitude by matching two adjacent photos* |
+| *Figure 6. Background of estimation of photo's ground altitude by matching two adjacent photos* |
 
 ### Simple correction
 
 ![SimpleUI](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/SimpleUI.PNG?raw=true)
 |:--:| 
-| *Guide to Simple correction* |
+| *Figure 7. Guide to Simple correction* |
 
 ![SimpleCorr_Principle](https://github.com/verticalphotoplacer/VerticalPhotoPlacerPlugin/blob/master/docs/simplecorr_principle.png?raw=true)
 |:--:| 
-| *Background of estimation of photo's ground altitude by terrain substraction* |
+| *Figure 8. Background of estimation of photo's ground altitude by terrain substraction* |
 
 This feature tries to estimate photo's ground altitude from GPS altitude. The ground altitude is considered part of GPS altitude. The remaining part is terrain elevation. Therefore, to use Simple correction, a digital elevation data file (DEM) is required. DEM file could be SRTM or any applicable datasets. 
 
